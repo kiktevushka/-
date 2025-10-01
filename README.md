@@ -5,7 +5,7 @@
 Меня зовут Настюшка Киктева 
 Мне 24 года и я учусь делать прикольные сайты и осваиваю новые навыки 
 
-![Я студент онлайн школы](https://yandex.ru/images/search?from=tabbar&img_url=https%3A%2F%2Fwaldorfschule.ru%2Fwp-content%2Fuploads%2F2021%2F06%2Fundergraduate.png&lr=39&pos=1&rpt=simage&text=%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%20%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B0) [Фото студента]
+![Я студент онлайн школы](https://static.tildacdn.com/tild6535-3136-4664-b939-313664353138/undergraduate.png) 
 
 ## Чему я учусь? 
 
